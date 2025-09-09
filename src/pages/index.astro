@@ -1,16 +1,21 @@
 ---
-
+import { Image } from "astro:assets";
+import image1 from "../assets/images/albert-salim-aw8bNTZZhUM-unsplash.jpg";
+import image2 from "../assets/images/albert-salim-sw8-TNH2MFo-unsplash.jpg";
 ---
 
 <html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="generator" content={Astro.generator} />
+    <title>Astro</title>
+  </head>
+  <body>
+    <h1>Astro</h1>
+
+    <Image src={image1} alt="Hello 1" height="500" width="500" />
+    <Image src={image2} alt="Hello 3" height="500" width="500" />
+  </body>
 </html>
